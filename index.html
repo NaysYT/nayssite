@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#07060d" />
+<meta name="description" content="NAYSSMP — уютный Minecraft SMP-сервер 1.21.11 с самописными плагинами, кейсами и крутым комьюнити. Донат-привилегии: VIP, VIP+, PRO, ULTRA, LEGEND, SPONSOR, BULL, TIKTOK." />
+<title>NAYSSMP — Донат-привилегии | Minecraft SMP 1.21.11</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ==================== NAVBAR ==================== -->
+<header class="navbar" id="navbar">
+  <div class="container navbar__inner">
+    <a href="#top" class="logo" aria-label="NAYSSMP — на главную">
+      <span class="logo__mark">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 2 3 7v10l9 5 9-5V7z"/>
+          <path d="m3 7 9 5 9-5"/>
+          <path d="M12 12v10"/>
+        </svg>
+      </span>
+      <span class="logo__text">NAYS<span>SMP</span></span>
+    </a>
+
+    <nav class="navbar__links" id="navLinks" aria-label="Основная навигация">
+      <a href="#privileges" class="nav-link">Привилегии</a>
+      <a href="#howto" class="nav-link">Как купить</a>
+      <a href="#rules" class="nav-link">Правила</a>
+      <button class="btn btn--ip btn--sm" data-copy-ip type="button" title="Скопировать IP">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="9" y="9" width="12" height="12" rx="2"/>
+          <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+        </svg>
+        <span>nayssmp.abrdns.com</span>
+      </button>
+    </nav>
+
+    <button class="burger" id="burger" aria-label="Меню" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ==================== HERO ==================== -->
+  <section class="hero">
+    <canvas id="particles" class="hero__canvas" aria-hidden="true"></canvas>
+    <div class="hero__glow hero__glow--1" aria-hidden="true"></div>
+    <div class="hero__glow hero__glow--2" aria-hidden="true"></div>
+
+    <div class="container hero__inner">
+      <div class="hero__badge reveal">
+        <span class="pulse-dot"></span>
+        Сервер 1.21.11 · Онлайн 24/7
+      </div>
+
+      <h1 class="hero__title reveal">NAYSSMP</h1>
+
+      <p class="hero__subtitle reveal">
+        Уютный SMP-сервер с уникальными самописными плагинами,
+        кейсами и крутым комьюнити
+      </p>
+
+      <div class="hero__actions reveal">
+        <a href="#privileges" class="btn btn--primary btn--lg">
+          Выбрать привилегию
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 5v14"/><path d="m19 12-7 7-7-7"/>
+          </svg>
+        </a>
+        <button class="btn btn--glass btn--lg" data-copy-ip type="button">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="9" y="9" width="12" height="12" rx="2"/>
+            <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+          </svg>
+          <span>Скопировать IP</span>
+        </button>
+      </div>
+
+      <div class="hero__stats reveal">
+        <div class="stat">
+          <span class="stat__value">1.21.11</span>
+          <span class="stat__label">Версия</span>
+        </div>
+        <div class="stat">
+          <span class="stat__value">nayssmp.abrdns.com</span>
+          <span class="stat__label">IP сервера</span>
+        </div>
+        <div class="stat">
+          <span class="stat__value">8</span>
+          <span class="stat__label">Привилегий</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PRIVILEGES ==================== -->
+  <section class="section" id="privileges">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="section__eyebrow">Каталог</span>
+        <h2 class="section__title">Донат-привилегии</h2>
+        <p class="section__desc">
+          Выбери подходящий ранг. Все привилегии выдаются моментально командой
+          <code class="inline-code">/ndon give</code> сразу после оплаты.
+        </p>
+      </div>
+
+      <div class="filter reveal" role="tablist" aria-label="Фильтр привилегий">
+        <button class="filter__btn is-active" data-filter="all" role="tab" aria-selected="true">Все</button>
+        <button class="filter__btn" data-filter="basic" role="tab" aria-selected="false">Базовые</button>
+        <button class="filter__btn" data-filter="premium" role="tab" aria-selected="false">Премиум</button>
+        <button class="filter__btn" data-filter="exclusive" role="tab" aria-selected="false">Эксклюзив</button>
+      </div>
+
+      <!--
+        ВАЖНО: чтобы поменять цену — измени ТОЛЬКО атрибут data-price
+        и текст внутри .card__price. Всё остальное подхватится автоматически.
+      -->
+      <div class="cards">
+
+        <!-- VIP -->
+        <article class="card reveal" style="--accent:#22d3ee"
+                 data-id="vip" data-name="VIP" data-price="39" data-category="basic">
+          <div class="card__top">
+            <h3 class="card__title">VIP</h3>
+            <span class="card__badge">Базовый</span>
+          </div>
+          <div class="card__price">39 ₽</div>
+          <p class="card__note">Начальная привилегия</p>
+          <ul class="card__features">
+            <li>Префикс <b>[VIP]</b> в чате и табе</li>
+            <li>Цветной ник в чате</li>
+            <li><code>/kit vip</code> — набор раз в 24 часа</li>
+            <li>2 дополнительных дома</li>
+            <li>Доступ к <code>/hat</code></li>
+            <li>Приоритетный вход на сервер</li>
+          </ul>
+          <button class="btn btn--primary btn--full" data-buy type="button">Купить</button>
+        </article>
+
+        <!-- VIP+ -->
+        <article class="card reveal" style="--accent:#3b82f6"
+                 data-id="vip_plus" data-name="VIP+" data-price="69" data-category="basic">
+          <div class="card__top">
+            <h3 class="card__title">VIP+</h3>
+            <span class="card__badge">Базовый</span>
+          </div>
+          <div class="card__price">69 ₽</div>
+          <p class="card__note">Расширенные возможности</p>
+          <ul class="card__features">
+            <li>Все бонусы <b>VIP</b></li>
+            <li>Градиентный префикс <b>[VIP+]</b></li>
+            <li><code>/kit vip_plus</code> — набор раз в 24 часа</li>
+            <li>4 дополнительных дома</li>
+            <li>Команды <code>/workbench</code> и <code>/enderchest</code></li>
+            <li>+1 кейс в месяц</li>
+            <li>Цветной чат</li>
+          </ul>
+          <button class="btn btn--primary btn--full" data-buy type="button">Купить</button>
+        </article>
+
+        <!-- PRO -->
+        <article class="card reveal" style="--accent:#a855f7"
+                 data-id="pro" data-name="PRO" data-price="109" data-category="basic">
+          <div class="card__top">
+            <h3 class="card__title">PRO</h3>
+            <span class="card__badge">Базовый</span>
+          </div>
+          <div class="card__price">109 ₽</div>
+          <p class="card__note">Продвинутый статус</p>
+          <ul class="card__features">
+            <li>Все бонусы <b>VIP+</b></li>
+            <li>Префикс <b>[PRO]</b> в чате и табе</li>
+            <li><code>/kit pro</code> — набор раз в 24 часа</li>
+            <li>6 дополнительных домов</li>
+            <li>Команды <code>/feed</code> и <code>/heal</code></li>
+            <li>2 кейса в месяц</li>
+            <li>Доступ к <code>/craft</code></li>
+          </ul>
+          <button class="btn btn--primary btn--full" data-buy type="button">Купить</button>
+        </article>
+
+        <!-- ULTRA -->
+        <article class="card reveal" style="--accent:#8b5cf6"
+                 data-id="ultra" data-name="ULTRA" data-price="259" data-category="premium">
+          <div class="card__top">
+            <h3 class="card__title">ULTRA</h3>
+            <span class="card__badge card__badge--premium">Премиум</span>
+          </div>
+          <div class="card__price">259 ₽</div>
+          <p class="card__note">Высокий ранг</p>
+          <ul class="card__features">
+            <li>Все бонусы <b>PRO</b></li>
+            <li>Префикс <b>[ULTRA]</b> с подсветкой</li>
+            <li><code>/kit ultra</code> — набор раз в 24 часа</li>
+            <li>8 дополнительных домов</li>
+            <li><code>/fly</code> в зонах спавна</li>
+            <li>3 кейса в месяц</li>
+            <li>Команда <code>/nick</code></li>
+            <li>Эффекты частиц вокруг персонажа</li>
+          </ul>
+          <button class="btn btn--primary btn--full" data-buy type="button">Купить</button>
+        </article>
+
+        <!-- LEGEND -->
+        <article class="card reveal" style="--accent:#f472b6"
+                 data-id="legend" data-name="LEGEND" data-price="369" data-category="premium">
+          <div class="card__top">
+            <h3 class="card__title">LEGEND</h3>
+            <span class="card__badge card__badge--premium">Премиум</span>
+          </div>
+          <div class="card__price">369 ₽</div>
+          <p class="card__note">Легендарный статус</p>
+          <ul class="card__features">
+            <li>Все бонусы <b>ULTRA</b></li>
+            <li>Префикс <b>[LEGEND]</b> с анимацией</li>
+            <li><code>/kit legend</code> — набор раз в 24 часа</li>
+            <li>12 дополнительных домов</li>
+            <li><code>/hat</code> и <code>/workbench</code> без кулдауна</li>
+            <li>5 кейсов в месяц</li>
+            <li>Кастомные эффекты и питомец</li>
+            <li>Приоритетная поддержка</li>
+          </ul>
+          <button class="btn btn--primary btn--full" data-buy type="button">Купить</button>
+        </article>
+
+        <!-- SPONSOR -->
+        <article class="card reveal" style="--accent:#fb923c"
+                 data-id="sponsor" data-name="SPONSOR" data-price="499" data-category="premium">
+          <div class="card__top">
+            <h3 class="card__title">SPONSOR</h3>
+            <span class="card__badge card__badge--premium">Премиум</span>
+          </div>
+          <div class="card__price">499 ₽</div>
+          <p class="card__note">Статус спонсора сервера</p>
+          <ul class="card__features">
+            <li>Все бонусы <b>LEGEND</b></li>
+            <li>Анимированный префикс <b>[SPONSOR]</b></li>
+            <li><code>/fly</code> везде, кроме PvP-зон</li>
+            <li><code>/enderchest</code> без кулдауна</li>
+            <li>Максимум комфорта и удобства</li>
+            <li>10 кейсов в месяц</li>
+            <li>Личный варп <code>/warp sponsor</code></li>
+            <li>Уникальный цвет ника</li>
+          </ul>
+          <button class="btn btn--primary btn--full" data-buy type="button">Купить</button>
+        </article>
+
+        <!-- BULL -->
+        <article class="card card--special reveal" style="--accent:#fbbf24"
+                 data-id="bull" data-name="BULL" data-price="699" data-category="exclusive">
+          <div class="card__top">
+            <h3 class="card__title">BULL</h3>
+            <span class="card__badge card__badge--gold">Эксклюзив</span>
+          </div>
+          <div class="card__price">699₽</div>
+          <p class="card__note">Фирменная привилегия NAYSSMP</p>
+          <ul class="card__features">
+            <li>Абсолютно все бонусы предыдущих рангов</li>
+            <li>Эксклюзивный префикс <b>[BULL]</b></li>
+            <li>Уникальный предмет — <b>Электробультaрь</b></li>
+            <li>Уникальный предмет — <b>Шар Бульки</b></li>
+            <li><code>/fly</code> без ограничений</li>
+            <li>Личный варп и кастомный питомец</li>
+            <li>15 кейсов в месяц</li>
+            <li>Доступ к закрытым ивентам</li>
+          </ul>
+          <button class="btn btn--gold btn--full" data-buy type="button">Купить</button>
+        </article>
+
+        <!-- TIKTOK -->
+        <article class="card reveal" style="--accent:#ff0050"
+                 data-id="tiktok" data-name="TIKTOK" data-price="0" data-category="exclusive">
+          <div class="card__top">
+            <h3 class="card__title">
+              TIKTOK
+              <svg class="tiktok-icon" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true">
+                <path d="M16.6 5.82A5.61 5.61 0 0 1 15.3 2h-3.16v13.05a2.7 2.7 0 1 1-1.93-2.59V9.24a5.86 5.86 0 1 0 5.09 5.81V8.68a8.76 8.76 0 0 0 5.09 1.63V7.16a5.6 5.6 0 0 1-3.79-1.34z"/>
+              </svg>
+            </h3>
+            <span class="card__badge card__badge--pink">Медиа</span>
+          </div>
+          <div class="card__price">Что б получить сними 5 видео на канал</div>
+          <p class="card__note">Для контент-мейкеров — по заявке</p>
+          <ul class="card__features">
+            <li>Значок <b>TikTok</b> в чате и табе</li>
+            <li>Префикс <b>[TIKTOK]</b></li>
+            <li>Выдаётся за ролик про сервер или по заявке</li>
+            <li><code>/kit tiktok</code> — набор раз в 24 часа</li>
+            <li>4 дополнительных дома</li>
+            <li>Приоритетный вход на сервер</li>
+            <li>Промокод для твоих подписчиков</li>
+            <li>Помощь с продвижением контента</li>
+          </ul>
+          <button class="btn btn--pink btn--full" data-buy type="button">Оставить заявку</button>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== HOW TO ==================== -->
+  <section class="section" id="howto">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="section__eyebrow">Всего 3 шага</span>
+        <h2 class="section__title">Как получить донат</h2>
+        <p class="section__desc">Максимально просто — от выбора до статуса в игре проходит меньше минуты.</p>
+      </div>
+
+      <div class="steps">
+        <div class="step reveal">
+          <span class="step__num">01</span>
+          <h3 class="step__title">Выбери привилегию</h3>
+          <p class="step__text">Открой каталог и выбери подходящий ранг — от базового VIP до эксклюзивного BULL.</p>
+        </div>
+        <div class="step reveal">
+          <span class="step__num">02</span>
+          <h3 class="step__title">Укажи точный ник</h3>
+          <p class="step__text">Введи свой ник на сервере без ошибок — именно на него будет выдан статус.</p>
+        </div>
+        <div class="step reveal">
+          <span class="step__num">03</span>
+          <h3 class="step__title">Оплати и получи</h3>
+          <p class="step__text">После оплаты статус выдаётся мгновенно командой <code>/ndon give</code>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== RULES ==================== -->
+  <section class="section" id="rules">
+    <div class="container">
+      <div class="section__head reveal">
+        <span class="section__eyebrow">Правила</span>
+        <h2 class="section__title">Коротко о главном</h2>
+        <p class="section__desc">Полный список правил доступен в Discord-сервере NAYSSMP.</p>
+      </div>
+
+      <div class="rules">
+        <div class="rule reveal">
+          <span class="rule__icon">🤝</span>
+          <h3>Уважай игроков</h3>
+          <p>Без оскорблений, травли и токсичности. Мы за уютное комьюнити.</p>
+        </div>
+        <div class="rule reveal">
+          <span class="rule__icon">🚫</span>
+          <h3>Без читов и багов</h3>
+          <p>Любые сторонние программы и эксплойты — мгновенный бан без возврата доната.</p>
+        </div>
+        <div class="rule reveal">
+          <span class="rule__icon">🏠</span>
+          <h3>Не гриферь</h3>
+          <p>Разрушение чужих построек и воровство запрещены. PvP — только по согласию.</p>
+        </div>
+        <div class="rule reveal">
+          <span class="rule__icon">💬</span>
+          <h3>Не спамь</h3>
+          <p>Флуд, реклама и капс в чате наказываются мутом. Пиши по делу.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ==================== FOOTER ==================== -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <div class="footer__brand">
+      <a href="#top" class="logo">
+        <span class="logo__mark">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 2 3 7v10l9 5 9-5V7z"/>
+            <path d="m3 7 9 5 9-5"/>
+            <path d="M12 12v10"/>
+          </svg>
+        </span>
+        <span class="logo__text">NAYS<span>SMP</span></span>
+      </a>
+      <p class="footer__tagline">Уютный SMP-сервер с самописными плагинами и крутым комьюнити.</p>
+      <button class="btn btn--glass btn--sm footer__ip" data-copy-ip type="button">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="9" y="9" width="12" height="12" rx="2"/>
+          <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+        </svg>
+        nayssmp.abrdns.com
+      </button>
+    </div>
+
+    <nav class="footer__col" aria-label="Навигация в подвале">
+      <h4>Сервер</h4>
+      <a href="#privileges">Привилегии</a>
+      <a href="#howto">Как купить</a>
+      <a href="#rules">Правила</a>
+    </nav>
+
+    <nav class="footer__col" aria-label="Соцсети">
+      <h4>Соцсети</h4>
+      <a href="https://discord.gg/" target="_blank" rel="noopener">Discord</a>
+      <a href="https://t.me/" target="_blank" rel="noopener">Telegram</a>
+      <a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a>
+    </nav>
+  </div>
+
+  <div class="container footer__bottom">
+    <p>© <span id="year">2025</span> NAYSSMP. Все права защищены.</p>
+    <p class="footer__disclaimer">
+      Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
+    </p>
+  </div>
+</footer>
+
+<!-- ==================== MODAL ==================== -->
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modal__backdrop" data-close></div>
+
+  <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal__close" data-close aria-label="Закрыть" type="button">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+        <path d="M18 6 6 18M6 6l12 12"/>
+      </svg>
+    </button>
+
+    <div class="modal__head">
+      <span class="modal__rank" id="modalRank">VIP</span>
+      <h3 class="modal__title" id="modalTitle">Оформление привилегии</h3>
+      <p class="modal__sub">Введи свой точный ник на сервере NAYSSMP</p>
+    </div>
+
+    <label class="field">
+      <span class="field__label">Игровой ник</span>
+      <input id="nickInput" type="text" placeholder="Steve" autocomplete="off"
+             spellcheck="false" maxlength="16" inputmode="text" />
+      <span class="field__error" id="nickError"></span>
+    </label>
+
+    <div class="modal__price-row">
+      <span>Итого к оплате</span>
+      <strong id="modalPrice">199 ₽</strong>
+    </div>
+
+    <div class="cmd">
+      <div class="cmd__head">
+        <span>Команда автовыдачи</span>
+        <span class="cmd__tag">admin</span>
+      </div>
+      <code class="cmd__text" id="cmdText">/ndon give &lt;ник&gt; vip</code>
+      <button class="btn btn--ghost btn--sm btn--full" id="copyCmd" type="button">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="9" y="9" width="12" height="12" rx="2"/>
+          <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
+        </svg>
+        Скопировать команду
+      </button>
+    </div>
+
+    <div class="modal__actions">
+      <button class="btn btn--primary btn--full" id="payBtn" type="button">Перейти к оплате</button>
+      <button class="btn btn--ghost btn--full" data-close type="button">Отмена</button>
+    </div>
+
+    <p class="modal__note">
+      После оплаты статус выдаётся автоматически командой <code>/ndon give</code>.
+      Если что-то пошло не так — напиши нам в Discord.
+    </p>
+  </div>
+</div>
+
+<!-- ==================== TOAST ==================== -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
